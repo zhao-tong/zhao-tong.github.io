@@ -2,6 +2,7 @@
 
 === Preprints
 - [https://arxiv.org/pdf/2610.29932 FrontierCS 2: A Benchmark for Computer Science R&D]\n Qiuyang Mang, Wenhao Chai, ..., *Tong Zhao*, Yunzhong He, Hanchen Li, Ofir Press, Jiantao Jiao, Kunle Olukotun, Karthik R. Narasimhan, Jingbo Shang, Koushik Sen, Matei Zaharia, Alex Dimakis, Ion Stoica, Joseph E. Gonzalez, and Alvin Cheung.\n arXiv: 2610.29932, 2026.
+- [https://arxiv.org/pdf/2610.28815 Forging More Tasks into Better Harnesses: Agentic Harness Evolution via Successive Scale Racing]\n Jingzhe Liu, Jiliang Tang, *Tong Zhao*, Neil Shah, and Mingxuan Ju.\n arXiv: 2610.28815, 2026.
 - [https://arxiv.org/pdf/2610.09426 RSI-Forge: From Research Papers to Environments for Recursive Self-Improvement]\n Renxiong Wang, Darvin Yi, Abril Herrlein, Anas Mahmoud, ..., *Tong Zhao*, and Yunzhong He.\n arXiv: 2610.09426, 2026.
 - [https://arxiv.org/pdf/2610.08966 Humanity's Sixth Sense: Benchmarking Intuitive Visual Reasoning in Multimodal Models]\n Xingang Guo, Jing Gu, Brian Jang, Renxiong Wang, ..., *Tong Zhao*, Yinfei Yang, and Yunzhong He.\n arXiv: 2610.08966, 2026.
 - [https://arxiv.org/pdf/2609.13463 Root-Cause Attribution Is a Search Problem: Continual Search for Long-Horizon Agent Failures]\n Harsh Raj, David Lee, Anas Mahmoud, Renxiong Wang, Razvan-Gabriel Dumitru, Chenguang Wang, *Tong Zhao*, Yunzhong He, Darvin Yi, and Vipul Gupta.\n arXiv: 2609.13463, 2026.
@@ -16,6 +17,7 @@
 
 === Peer-reviewed Papers
 - [/ IncAgg: Efficient Memory-Enhanced Graph Learning via Incremental Aggregation]\n Xingyue Shi, Zhichao Hou, Jiahao Zhang, Suhang Wang, *Tong Zhao*, Neil Shah, and Xiaorui Liu.\n /Conference on Neural Information Processing Systems (*NeurIPS*)/, 2026.
+- [https://arxiv.org/pdf/2610.14550 LLM-based User-Product Relevance Evaluation for Dynamic Product Advertising]\n Wen Zhang, Xiao Bai, Hsiang-Wei Chao, Mengfan Zhu, *Tong Zhao*, Mingxuan Ju, Xiaodong Liu, Congfei Zhang, Yunzhi Zhou, Yajun Wang, Jinchao Li, and Yu Zhang.\n /ACM International Conference on Information and Knowledge Management (*CIKM*)/, 2026.
 - [/ RoutePO: Personalized Routing Policy Optimization for LLM-based Multi-Channel Recall]\n Zaiyi Zheng, Yaochen Zhu, Mingxuan Ju, *Tong Zhao*, Neil Shah, and Jundong Li.\n /Findings of Empirical Methods in Natural Language Processing (*EMNLP*)/, 2026.
 - [/ Beyond Fixed Depths and Widths: Optimizing Textual Decoding Tries in LLM-based Generative Recommendation]\n Jingzhe Liu, Hanbing Wang, Jiliang Tang, Liam Collins, *Tong Zhao*, Neil Shah, and Mingxuan Ju.\n /ACM Conference on Recommender Systems (*RecSys*)/, 2026.
 - [https://arxiv.org/pdf/2512.17820 Understanding ID-Text Complementarity in Sequential Recommendation]\n Liam Collins, Bhuvesh Kumar, Mingxuan Ju, *Tong Zhao*, Donald Loveland, Leonardo Neves, and Neil Shah.\n /ACM Conference on Recommender Systems (*RecSys*)/, 2026.
