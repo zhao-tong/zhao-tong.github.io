@@ -1,6 +1,7 @@
 # Shared publication list - included by index.jemdoc and papers.jemdoc. Edit papers here.
 
 === Preprints
+- [https://static.remotasks.com/uploads/6a8dcf7f9a28fc4d7f8ba553/Post_Training_Nemotron_for_Deep_Research%20%28final%20version%29.pdf Post-Training Nemotron for Deep Research: Specialize, Rebalance, Refine, and Audit]\n Yuan (Christy) Li, Igor Shalyminov, George Pu, Sanjay Patnala, ..., *Tong Zhao*, Robert Vacareanu, Yunzhong He, Francis deSouza, and Yuan (Emily) Xue.\n Technical report, 2026.
 - [https://arxiv.org/pdf/2610.29932 FrontierCS 2: A Benchmark for Computer Science R&D]\n Qiuyang Mang, Wenhao Chai, ..., *Tong Zhao*, Yunzhong He, Hanchen Li, Ofir Press, Jiantao Jiao, Kunle Olukotun, Karthik R. Narasimhan, Jingbo Shang, Koushik Sen, Matei Zaharia, Alex Dimakis, Ion Stoica, Joseph E. Gonzalez, and Alvin Cheung.\n arXiv: 2610.29932, 2026.
 - [https://arxiv.org/pdf/2610.28815 Forging More Tasks into Better Harnesses: Agentic Harness Evolution via Successive Scale Racing]\n Jingzhe Liu, Jiliang Tang, *Tong Zhao*, Neil Shah, and Mingxuan Ju.\n arXiv: 2610.28815, 2026.
 - [https://arxiv.org/pdf/2610.09426 RSI-Forge: From Research Papers to Environments for Recursive Self-Improvement]\n Renxiong Wang, Darvin Yi, Abril Herrlein, Anas Mahmoud, ..., *Tong Zhao*, and Yunzhong He.\n arXiv: 2610.09426, 2026.
