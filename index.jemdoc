@@ -17,6 +17,7 @@ Profiles: [https://github.com/zhao-tong GitHub], [https://www.linkedin.com/in/zh
 I lead the post-training research team at Scale AI, where we build post-training data, methods, and agentic RL environments; develop frontier evaluations and benchmarks; and run post-training data and evaluation programs with leading AI labs. My research centers on scalable supervision for long-horizon agents in professional, scientific, and personal domains, as well as recursive self-improvement and agent safety and alignment. Previously, I was a Staff Research Scientist at Snap Research, where I led research and production efforts on agentic search, generative recommendation, and personalization. I received my Ph.D. in Computer Science and Engineering from the University of Notre Dame in 2022, advised by [http://www.meng-jiang.com/ Prof. Meng Jiang].
 
 == News
+- Dec. 2026: We released [https://arxiv.org/abs/2612.25628 FEAL: The First Exam for Agentic Laboratories], a benchmark for AI agents running lab experiments end to end!
 - Oct. 2026: We released [https://labs.scale.com/leaderboard/hss Humanity's Sixth Sense (HSS)], a benchmark for intuitive visual reasoning in multimodal models!
 - Sept. 2026: Our [https://labs.scale.com/rsi-benchmark/contribute RSI-Bench] is calling for task contributions from ML researchers!
 - June 2026: I've joined Scale AI to work on post-training.
